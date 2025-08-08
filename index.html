@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buyer–Seller Onboarding</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Buyer–Seller Onboarding</h1>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="buyer">Buyer Form</button>
+        <button class="tab-btn" data-tab="seller">Seller Form</button>
+      </div>
+
+      <form id="buyer" class="tab-content active">
+        <label>Full Name</label>
+        <input type="text" name="buyerName" required />
+
+        <label>Email</label>
+        <input type="email" name="buyerEmail" required />
+
+        <label>Budget (USD)</label>
+        <input type="number" name="budget" min="1000" required />
+
+        <button type="submit">Submit Buyer Info</button>
+      </form>
+
+      <form id="seller" class="tab-content">
+        <label>Full Name</label>
+        <input type="text" name="sellerName" required />
+
+        <label>Email</label>
+        <input type="email" name="sellerEmail" required />
+
+        <label>Business Description</label>
+        <textarea name="businessDesc" rows="3" required></textarea>
+
+        <button type="submit">Submit Seller Info</button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
